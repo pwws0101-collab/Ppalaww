@@ -1,0 +1,17 @@
+{
+  "name": "야구 경기 시뮬레이터",
+  "short_name": "야구 시뮬",
+  "description": "스카우트·육성·FA·시즌 운영까지 즐기는 야구 매니지먼트 시뮬레이터",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1711",
+  "theme_color": "#14402a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
